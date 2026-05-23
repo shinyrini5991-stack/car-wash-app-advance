@@ -1,0 +1,279 @@
+:root {
+  --bg: #f3f5f9;
+  --panel: #ffffff;
+  --text: #04294f;
+  --accent: #003da5;
+  --accent-soft: #e7efff;
+  --border: #d7def0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.app-header {
+  margin-bottom: 24px;
+  padding: 28px 30px;
+  background: linear-gradient(135deg, #0052cc 0%, #003da5 100%);
+  color: white;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.auth-header {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.app-header h1 {
+  margin: 0 0 8px;
+  font-size: 2rem;
+}
+
+.welcome-message {
+  margin: 8px 0 0;
+  opacity: 0.95;
+  font-size: 1rem;
+}
+
+.auth-panel {
+  width: 100%;
+  max-width: 380px;
+  display: grid;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.auth-panel input,
+.auth-panel button {
+  width: 100%;
+}
+
+.auth-controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.page-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.panel {
+  padding: 24px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 16px 32px rgba(15, 23, 42, 0.05);
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  margin: 18px 0 8px;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+input[type="password"],
+select,
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--text);
+  font: inherit;
+}
+
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+button.secondary {
+  background: #ffffff;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  margin-left: 12px;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.action-btn {
+  margin: 0;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  margin-right: 8px;
+}
+
+.action-btn.edit {
+  background: #4caf50;
+}
+
+.action-btn.delete {
+  background: #f44336;
+}
+
+.dashboard {
+  grid-column: 1 / -1;
+}
+
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.stat-card {
+  padding: 16px;
+  background: #f0f4ff;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.filters-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  align-items: end;
+}
+
+.filter-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.filter-note {
+  margin-top: 16px;
+  color: #556a90;
+}
+
+.customers-section,
+.daily-services-section {
+  grid-column: 1 / -1;
+}
+
+.daily-services-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.service-day {
+  padding: 18px;
+  margin-top: 18px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #fafbff;
+}
+
+.service-day-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+  color: #1f3c88;
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.9rem;
+  color: #556a90;
+  margin-bottom: 8px;
+}
+
+.stat-value {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.bookings-section {
+  grid-column: 1 / -1;
+}
+
+.bookings-table {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+th {
+  background: #f0f4ff;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 1px solid var(--border);
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+tr:hover {
+  background: #f9fbff;
+}
+
+.status-paid {
+  color: #4caf50;
+  font-weight: 600;
+}
+
+.status-pending {
+  color: #ff9800;
+  font-weight: 600;
+}
+
+.app-footer {
+  margin-top: 20px;
+  color: #556a90;
+  font-size: 0.95rem;
+}
